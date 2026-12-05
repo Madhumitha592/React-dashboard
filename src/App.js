@@ -1,25 +1,20 @@
-import logo from './logo.svg';
-import './App.css';
-
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+import React from "react"
+import Counter from "./components/Counter"
+import RandomNumber from "./components/RandomNumber"
+import "./App.css"
+function App(){
+    return(
+        <section className="container">
+            <header className="header">
+                <h1>React Utitlity Dashboard</h1>
+                <p>A collection of interactive utilities built with React state and event handling.</p>
+            </header>
+           
+         <div className="items">
+            <Counter/>
+            <RandomNumber/>
+           </div>
+        </section>
+    )
 }
-
-export default App;
+export default App

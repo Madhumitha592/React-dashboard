@@ -1,0 +1,111 @@
+.card{
+  background: white;
+  padding: 35px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+.card h2 {
+  color: darkblue;
+  margin-bottom: 20px;
+  font-size: 25px;
+}
+.card1{
+    font-size: 20px;
+    margin-top: 3px;
+    color: gray;
+    font-weight: bold;
+}
+.card-value{
+  font-size: 60px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+button {
+  padding: 15px 18px;
+  border: none;
+  border-radius: 10px;
+  background-color:blue;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+.button1{
+    background-color: red;
+}
+button:hover {
+  background-color: #58ac66;
+}
+.message {
+  color: #dc2626;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/*Random Number*/
+.random-card {
+  background: white;
+  padding: 33px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.random-card h2 {
+  color:darkblue ;
+  margin-bottom: 24px;
+  font-size: 28px;
+}
+.random-number {
+  color: gray;
+  background-color: lightcyan;
+  display: flex;
+  width: 500px;
+  height: 150px;
+  border-radius: 10px;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.random-card button {
+  border: none;
+  padding: 13px 22px;
+  border-radius: 8px;
+  width: 400px;
+  background:blue;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+.random-card p{
+    margin-bottom: 5px;
+    color: gray;
+}
+.random-card button:hover {
+  background:greenyellow;
+}
+@media (max-width: 600px) {
+  .card,.random-card {
+    width: 90%;
+    }
+    .random-number{
+        font-size: 15px;
+        width:100%
+    }
+    .random-card button{
+        width:100%;
+
+    }
+}
+
+
+
+
